@@ -1,0 +1,56 @@
+/* Local icons stylesheet: emoji-based fallbacks for Font Awesome classes used in the site */
+
+/* Base: ensure FA <i> elements render emoji nicely */
+i[class^="fa"], i[class*=" fa-"] {
+  display: inline-block;
+  font-style: normal; /* ignore italic */
+  line-height: 1;
+  width: 1em;
+  text-align: center;
+}
+
+i[class^="fa"]::before, i[class*=" fa-"]::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em; /* similar to FA alignment */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+/* Social */
+.fab.fa-instagram::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect x='3' y='3' width='18' height='18' rx='4' ry='4' fill='none' stroke='%23ffffff' stroke-width='2'/><circle cx='12' cy='12' r='5' fill='none' stroke='%23ffffff' stroke-width='2'/><circle cx='17' cy='7' r='1.5' fill='%23ffffff'/></svg>"); }
+.fab.fa-linkedin::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect x='3' y='3' width='18' height='18' rx='3' fill='none' stroke='%23ffffff' stroke-width='2'/><circle cx='8.5' cy='9' r='1.2' fill='%23ffffff'/><rect x='7.5' y='10.8' width='2' height='6.2' fill='%23ffffff'/><path d='M12.5 17V11.2h2v1.1a2.3 2.3 0 0 1 2-1.3c1.4 0 2.5 1 2.5 2.8V17h-2v-2.8c0-.8-.5-1.3-1.2-1.3-.9 0-1.3.7-1.3 1.5V17h-2z' fill='%23ffffff'/></svg>"); }
+.fab.fa-facebook::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect x='3' y='3' width='18' height='18' rx='4' fill='none' stroke='%23ffffff' stroke-width='2'/><path d='M13 10h2V7h-2c-1.7 0-3 1.3-3 3v2H8v3h2v5h3v-5h2.2l.3-3H13v-2c0-.6.4-1 1-1Z' fill='%23ffffff'/></svg>"); }
+
+/* Tech & UI */
+.fas.fa-code::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M9 18L3 12l6-6' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><path d='M15 6l6 6-6 6' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>"); }
+.fab.fa-react::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='2' fill='currentColor'/><ellipse cx='12' cy='12' rx='9' ry='4' fill='none' stroke='currentColor' stroke-width='1.5' transform='rotate(0 12 12)'/><ellipse cx='12' cy='12' rx='9' ry='4' fill='none' stroke='currentColor' stroke-width='1.5' transform='rotate(60 12 12)'/><ellipse cx='12' cy='12' rx='9' ry='4' fill='none' stroke='currentColor' stroke-width='1.5' transform='rotate(120 12 12)'/></svg>"); }
+.fas.fa-mobile-alt::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect x='7' y='3' width='10' height='18' rx='2' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='12' cy='18' r='1' fill='currentColor'/></svg>"); }
+.fas.fa-paint-brush::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M14 3l7 7-8 8-4-4 5-5-3-3 3-3z' fill='none' stroke='currentColor' stroke-width='2'/><path d='M7 17c-2 0-3 1-3 3 2 0 3-1 3-3z' fill='currentColor'/></svg>"); }
+
+/* Education */
+.fas.fa-graduation-cap::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M2 9l10-5 10 5-10 5L2 9z' fill='none' stroke='currentColor' stroke-width='2'/><path d='M6 12v5a6 3 0 0 0 12 0v-5' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+.fas.fa-school::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M3 10l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9z' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+
+/* Skills */
+.fab.fa-html5::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M4 3h16l-1.5 17L12 23l-6.5-3L4 3z' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+.fab.fa-css3-alt::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M4 3h16l-2 17-6 3-6-3L4 3z' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+.fab.fa-js-square::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect x='3' y='3' width='18' height='18' rx='2' fill='none' stroke='currentColor' stroke-width='2'/><path d='M10 8v7a3 3 0 0 0 3 3' fill='none' stroke='currentColor' stroke-width='2'/><path d='M14.5 8h3l-2 7h2.5' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+.fab.fa-node-js::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><polygon points='12,2 22,7 22,17 12,22 2,17 2,7' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+
+/* Soft skills */
+.fas.fa-clock::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='9' fill='none' stroke='currentColor' stroke-width='2'/><path d='M12 7v6l4 2' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round'/></svg>"); }
+.fas.fa-users::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='8' cy='10' r='3' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='16' cy='10' r='3' fill='none' stroke='currentColor' stroke-width='2'/><path d='M3 20a5 5 0 0 1 10 0M11 20a5 5 0 0 1 10 0' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+.fas.fa-sync-alt::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M4 12a8 8 0 0 1 13.7-5.7L20 3v6h-6l2.5-2.5A6 6 0 1 0 18 16' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>"); }
+
+/* Certifications */
+.fas.fa-certificate::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='9' r='5' fill='none' stroke='currentColor' stroke-width='2'/><path d='M8 14l-2 7 6-3 6 3-2-7' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+.fas.fa-award::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='8' r='5' fill='none' stroke='currentColor' stroke-width='2'/><path d='M8 13l-2 9 6-3 6 3-2-9' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+
+/* Contact */
+.fas.fa-map-marker-alt::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z' fill='none' stroke='currentColor' stroke-width='2'/><circle cx='12' cy='10' r='2' fill='currentColor'/></svg>"); }
+.fas.fa-phone::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M22 17.5v2a2 2 0 0 1-2.2 2 19 19 0 0 1-8.3-3.1 18.7 18.7 0 0 1-5.8-5.8A19 19 0 0 1 2.6 4.3 2 2 0 0 1 4.6 2h2a2 2 0 0 1 2 1.7l.3 2a2 2 0 0 1-.6 1.8l-1.2 1.2a16 16 0 0 0 5.8 5.8l1.2-1.2a2 2 0 0 1 1.8-.6l2 .3A2 2 0 0 1 22 17.5z' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
+.fas.fa-envelope::before { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect x='3' y='5' width='18' height='14' rx='2' fill='none' stroke='currentColor' stroke-width='2'/><path d='M3 7l9 7 9-7' fill='none' stroke='currentColor' stroke-width='2'/></svg>"); }
